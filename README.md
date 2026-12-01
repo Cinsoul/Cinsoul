@@ -39,15 +39,7 @@ My engineering focus is on what makes an agent trustworthy enough for real produ
 
 ## Aria Code
 
-**The open, terminal-first AI coding & domain agent.** Available on [PyPI](https://pypi.org/project/aria-code/), [npm](https://www.npmjs.com/package/@artheras/aria-code), and native platform binaries for macOS, Linux, and Windows.
-
-<p align="center">
-  <a href="https://github.com/artheras/aria-code">
-    <img src="https://raw.githubusercontent.com/artheras/aria-code/main/docs/assets/aria-tui-home.png" width="820" alt="Aria Code native Rust TUI startup screen">
-  </a>
-  <br>
-  <sub>Aria Code native Rust terminal interface (`aria-native`) running locally with Ollama, slash commands, and `@file` completion.</sub>
-</p>
+**The open, terminal-first coding & domain agent.** Available on [PyPI](https://pypi.org/project/aria-code/), [npm](https://www.npmjs.com/package/@artheras/aria-code), and native platform binaries for macOS, Linux, and Windows.
 
 <p align="center">
   <a href="https://github.com/artheras/aria-code">
