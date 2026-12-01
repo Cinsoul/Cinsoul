@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/aria-mark-dark.png">
-    <img src="assets/aria-mark-light.png" width="64" alt="Aria">
+    <img src="assets/aria-mark-light.png" width="64" alt="Arthera">
   </picture>
 </p>
 
@@ -12,13 +12,13 @@
 </p>
 
 <p align="center">
-  I build AI systems that move from <b>intent to execution</b>:<br>
-  across code, financial research and logistics operations, with work you can check.
+  I build AI agent systems that move from <b>intent to execution</b>:<br>
+  across software engineering, quantitative finance, biomedical research, and supply-chain operations — with work you can verify.
 </p>
 
 <p align="center">
   <a href="https://github.com/artheras/aria-code">Aria Code</a> ·
-  <a href="https://arthera.finance">Arthera</a> ·
+  <a href="https://arthera.xyz">Arthera</a> ·
   <a href="https://github.com/artheras">GitHub org</a> ·
   <a href="https://www.linkedin.com/in/xindi-wang19990526">LinkedIn</a> ·
   <a href="https://xindi-blog.vercel.app">Blog</a>
@@ -26,44 +26,50 @@
 
 <br>
 
-## Building systems, not chatbots
+## Building verifiable agent systems
 
-I'm building **Aria**, an AI agent that does real work inside a real workspace: it reads the project and the data, uses tools, and leaves results behind that someone can verify.
+I'm building **Aria** at [**Arthera**](https://arthera.xyz) — an execution-first AI agent that works inside real repositories and data environments. It inspects codebases, calls deterministic MCP tools, enforces approval and sandbox boundaries, and verifies its own work before declaring a task done.
 
-My focus is on what makes an agent trustworthy enough to hand real work to: numbers that come from stated formulas and named data, one client's data kept apart from another's, and nothing written or run until a person approves it.
-
-I'm most interested in agent systems, evaluation, quantitative finance, logistics operations and developer tools.
+My engineering focus is on what makes an agent trustworthy enough for real production work:
+- **Deterministic & anti-lookahead**: financial numbers come from stated formulas, official SEC/market sources, and `as_of` point-in-time cutoffs — never guessed or leaked from the future.
+- **Native speed & local-first**: a zero-latency **Rust** TUI (`aria-native`) paired with a **Go** runtime (`aria-runtime`) and **Python** ecosystem, supporting local Ollama models as well as cloud providers.
+- **Composable MCP + Skills**: remote **Streamable HTTP** MCP servers that carry their own domain playbooks (`/server:skill`), guarded by `PreSkillShellCommand` hooks and explicit user approvals.
 
 <br>
 
 ## Aria Code
 
-**The open, terminal-first interface to Aria.** It inspects projects, works with live data, writes and runs code, and checks its own work before calling a task done.
+**The open, terminal-first AI coding & domain agent.** Available on [PyPI](https://pypi.org/project/aria-code/), [npm](https://www.npmjs.com/package/@artheras/aria-code), and native platform binaries for macOS, Linux, and Windows.
+
+<p align="center">
+  <a href="https://github.com/artheras/aria-code">
+    <img src="https://raw.githubusercontent.com/artheras/aria-code/main/docs/assets/aria-tui-home.png" width="820" alt="Aria Code native Rust TUI startup screen">
+  </a>
+  <br>
+  <sub>Aria Code native Rust terminal interface (`aria-native`) running locally with Ollama, slash commands, and `@file` completion.</sub>
+</p>
 
 <p align="center">
   <a href="https://github.com/artheras/aria-code">
     <img src="https://raw.githubusercontent.com/artheras/aria-code/main/docs/assets/demo-coding.gif" width="820" alt="A real Aria Code session: it writes fx.py and its tests, runs them after each step is approved, then reviews the change">
   </a>
   <br>
-  <sub>A real session, not a mock-up: Aria writes a module and its tests, runs them once each step is approved, then reviews the change.</sub>
+  <sub>A real execution session: Aria writes a module and its tests, runs verification after approval, and reviews the diff.</sub>
 </p>
 
 <table>
   <tr>
     <td width="33%" valign="top">
-      <img src="https://raw.githubusercontent.com/artheras/aria-code/main/docs/assets/demo-coding.png" alt="Aria Code writing and testing code">
-      <h4>Code</h4>
-      Writes code and builds projects. A change is done when the project's tests pass, and <code>/review</code> checks it like a careful colleague.
+      <h4>Code &amp; Native Runtime</h4>
+      Rust TUI (`aria-native`) + Go runtime (`aria-runtime`), live mid-turn <code>/steer</code>, <code>@file</code> completion, isolated worktrees, and automated test verification.
     </td>
     <td width="33%" valign="top">
-      <img src="https://raw.githubusercontent.com/artheras/aria-code/main/docs/assets/demo-finance.png" alt="Aria Code running a backtest">
-      <h4>Finance</h4>
-      Market data, risk, earnings and backtests. Every result names its data source, period and gaps.
+      <h4>Finance &amp; Point-in-Time</h4>
+      46+ deterministic MCP tools: DCF valuation, Beneish M-Score, SEC EDGAR monitor, stat-arb, and <code>as_of</code> anti-lookahead backtesting.
     </td>
     <td width="33%" valign="top">
-      <img src="https://raw.githubusercontent.com/artheras/aria-code/main/docs/assets/demo-logistics.png" alt="Aria Code analysing inventory and carriers">
-      <h4>Logistics</h4>
-      Inventory policy, carrier scoring and freight audits, one shipper's data at a time, with the formula in the result.
+      <h4>Healthcare &amp; Logistics</h4>
+      PubMed evidence bundles with SHA-256 quote provenance, plus multi-tenant warehouse inventory, carrier scoring, and freight audit MCP services.
     </td>
   </tr>
 </table>
@@ -77,7 +83,7 @@ I'm most interested in agent systems, evaluation, quantitative finance, logistic
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/aria-flow-dark.svg">
-    <img src="assets/aria-flow-light.svg" width="860" alt="How Aria works: intent, plan, then (after you approve) act and verify, then a result you can check. Models: local or cloud. Works in code, finance and logistics.">
+    <img src="assets/aria-flow-light.svg" width="860" alt="How Aria works: intent, plan, then (after you approve) act and verify, then a result you can check. Models: local or cloud. Works in code, finance, healthcare and logistics.">
   </picture>
 </p>
 
@@ -87,9 +93,9 @@ I'm most interested in agent systems, evaluation, quantitative finance, logistic
 
 <table>
   <tr>
-    <td width="33%" valign="top"><b>67 releases</b><br><sub>on <a href="https://pypi.org/project/aria-code/">PyPI</a> and <a href="https://www.npmjs.com/package/@artheras/aria-code">npm</a>, with native binaries for macOS, Linux and Windows</sub></td>
-    <td width="33%" valign="top"><b>40-task eval suite</b><br><sub>across coding, finance and logistics, each task built around a tempting wrong answer (<a href="https://github.com/artheras/aria-code/blob/main/docs/verifiable-evals.md">how it works</a>)</sub></td>
-    <td width="33%" valign="top"><b>Open source</b><br><sub><a href="https://github.com/artheras/aria-code/blob/main/LICENSE">Apache-2.0</a>; runs on local models or in the cloud</sub></td>
+    <td width="33%" valign="top"><b>128+ releases (v0.170.0)</b><br><sub>on <a href="https://pypi.org/project/aria-code/">PyPI</a> and <a href="https://www.npmjs.com/package/@artheras/aria-code">npm</a>, with native binaries for macOS, Linux, and Windows</sub></td>
+    <td width="33%" valign="top"><b>30-task public eval suite</b><br><sub>reproducible benchmark in <a href="https://github.com/artheras/evals">artheras/evals</a> across coding, finance, and logistics (<a href="https://github.com/artheras/aria-code/blob/main/docs/verifiable-evals.md">methodology</a>)</sub></td>
+    <td width="33%" valign="top"><b>38 verified agent skills</b><br><sub>open-source (<a href="https://github.com/artheras/aria-code/blob/main/LICENSE">Apache-2.0</a>) with automated gate checks in <a href="https://github.com/artheras/skills">artheras/skills</a></sub></td>
   </tr>
 </table>
 
@@ -99,23 +105,27 @@ I'm most interested in agent systems, evaluation, quantitative finance, logistic
 
 | | Project | What it is |
 |---|---|---|
-| **Flagship** | [Aria Code](https://github.com/artheras/aria-code) | The open AI agent for coding, financial research and logistics operations |
-| **Now** | [Stablecoin settlement audit](https://github.com/artheras/skills/tree/main/skills/stablecoin-settlement-audit) | Reconciles freight invoices against USDC payments: paid twice, short-paid, or sent to the wrong address. Read-only; it never touches keys |
-| **Skills** | [Arthera skills](https://github.com/artheras/skills) | Reusable agent skills for finance and logistics research, usable by Aria Code and other agents |
-| **Applied** | [Beichen Cloud Warehouse ERP](https://cinsoul.github.io/beichen-warehouse-erp-demo/) | A demo ERP for an overseas warehouse: receiving, storage locations, tasks and shipment tracking |
-| **Writing** | [Xindi's Blog](https://xindi-blog.vercel.app) | My personal blog, built with React and TypeScript |
+| **Flagship** | [Aria Code](https://github.com/artheras/aria-code) | Native Rust/Go/Python terminal AI agent for coding, research, and MCP workflows |
+| **Finance MCP** | [Financial Service](https://github.com/artheras/financial-service) | Institutional equity due diligence, DCF, SEC EDGAR, and `as_of` point-in-time backtesting MCP server |
+| **Healthcare MCP** | [Healthcare Service](https://github.com/artheras/healthcare-service) | PubMed literature search, SHA-256 evidence bundles, and clinical navigation MCP server |
+| **Logistics MCP** | [ERP Service](https://github.com/artheras/erp-service) | Tenant-isolated warehouse diagnostics, inventory planning, carrier scoring, and freight audit |
+| **Skills** | [Arthera Skills](https://github.com/artheras/skills) | 38 reusable agent skills across finance, commerce, supply chain, legal, and UI/motion |
+| **Benchmarks** | [Aria Evals](https://github.com/artheras/evals) | Public evaluation suite, pinned runner contract, and model leaderboard |
+| **Plugins** | [Aria Plugins](https://github.com/artheras/aria-plugins) | Remote MCP connections, OAuth/PayPal grants, and creative-media integrations |
+| **Applied** | [Beichen Cloud Warehouse ERP](https://cinsoul.github.io/beichen-warehouse-erp-demo/) | Overseas warehouse ERP demo: receiving, storage locations, tasks, and shipment tracking |
+| **Writing** | [Xindi's Blog](https://xindi-blog.vercel.app) | Engineering notes and essays, built with React and TypeScript |
 
 <br>
 
 ## Current focus
 
-**Aria**: agents that finish real work and show how they got there.<br>
-**Agent systems**: tool use, permissions, verification and evaluation.<br>
-**AI × finance**: market data, risk and backtests that don't borrow from the future.<br>
-**AI × logistics**: inventory, carriers and settlement, client by client.
+**Aria**: native Rust TUI, Streamable HTTP MCP, `server:skill` orchestration, and live `/steer`.<br>
+**Agent systems**: tool sandboxing, permission gates, `PreSkillShellCommand` hooks, and verifiable evals.<br>
+**AI × finance**: point-in-time (`as_of`) market data, SEC filings, and anti-lookahead backtesting.<br>
+**AI × healthcare & logistics**: provenance-checked PubMed evidence and tenant-isolated supply-chain ops.
 
 <br>
 
 <p align="center">
-  <sub>Python · TypeScript · LLM agents · MCP · Ollama · Gemini on Vertex AI · evals</sub>
+  <sub>Rust · Go · Python · TypeScript · MCP · Streamable HTTP · Ollama · Gemini · Evals</sub>
 </p>
